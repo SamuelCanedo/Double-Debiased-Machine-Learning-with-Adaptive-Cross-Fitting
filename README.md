@@ -10,4 +10,6 @@ The project evaluates the de-biasing properties of the Neyman-orthogonal score u
 ├── task1_final.py          # Monte Carlo engine for PL-IV simulation models (Task 1)
 ├── task2_final.py          # Adaptive K-fold selection via fold stability (Task 2)
 ├── requirements.txt        # System Python dependencies
+├── docs/                       # Full paper
+│   └── DML_term_paper.pdf
 └── README.md               # Setup and execution guide
