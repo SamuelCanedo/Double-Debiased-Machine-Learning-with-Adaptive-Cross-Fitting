@@ -11,10 +11,3 @@ The project evaluates the de-biasing properties of the Neyman-orthogonal score u
 ├── task2_final.py          # Adaptive K-fold selection via fold stability (Task 2)
 ├── requirements.txt        # System Python dependencies
 └── README.md               # Setup and execution guide
-
-Installation & Setup
-Clone the repository to your local environment or high-performance computing (HPC) cluster node:
-
-Bash
-git clone [https://github.com/your-username/dml-adaptive-crossfitting.git](https://github.com/your-username/dml-adaptive-crossfitting.git)
-cd dml-adaptive-crossfitting
